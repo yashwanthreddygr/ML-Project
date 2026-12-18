@@ -1,0 +1,359 @@
+{
+  "raw_dataset_file": "recipes-with-nutrition.csv",
+  "raw_rows": 39447,
+  "raw_cols": 18,
+  "raw_dtypes": {
+    "recipe_name": "str",
+    "source": "str",
+    "url": "str",
+    "servings": "float64",
+    "calories": "float64",
+    "total_weight_g": "float64",
+    "image_url": "str",
+    "diet_labels": "str",
+    "health_labels": "str",
+    "cautions": "str",
+    "cuisine_type": "str",
+    "meal_type": "str",
+    "dish_type": "str",
+    "ingredient_lines": "str",
+    "ingredients": "str",
+    "total_nutrients": "str",
+    "daily_values": "str",
+    "digest": "str"
+  },
+  "raw_missing": {
+    "recipe_name": 0,
+    "source": 0,
+    "url": 0,
+    "servings": 0,
+    "calories": 0,
+    "total_weight_g": 0,
+    "image_url": 277,
+    "diet_labels": 0,
+    "health_labels": 0,
+    "cautions": 0,
+    "cuisine_type": 0,
+    "meal_type": 0,
+    "dish_type": 0,
+    "ingredient_lines": 0,
+    "ingredients": 0,
+    "total_nutrients": 0,
+    "daily_values": 0,
+    "digest": 0
+  },
+  "exact_row_duplicates": 0,
+  "duplicate_urls": 0,
+  "duplicate_recipe_names": 1205,
+  "dedup_subset_removed": 34,
+  "clean_rows": 39413,
+  "clean_cols": 63,
+  "labeled_rows_for_ml": 39293,
+  "unlabeled_rows_excluded_from_ml": 120,
+  "food_category_counts": {
+    "Main Course": 16136,
+    "Desserts & Sweets": 7707,
+    "Salads & Starters": 5147,
+    "Beverages": 2844,
+    "Condiments & Sauces": 2721,
+    "Bakery & Breakfast": 2420,
+    "Soups & Light Meals": 2318
+  },
+  "nutrient_missing_counts": {
+    "kcal_per_srv": 0,
+    "protein_g": 0,
+    "fat_g": 1,
+    "carbs_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "net_carbs_g": 26,
+    "sat_fat_g": 1,
+    "mono_fat_g": 1,
+    "poly_fat_g": 1,
+    "trans_fat_g": 235,
+    "cholesterol_mg": 2,
+    "sodium_mg": 0,
+    "calcium_mg": 1,
+    "magnesium_mg": 1,
+    "potassium_mg": 1,
+    "iron_mg": 0,
+    "zinc_mg": 1,
+    "phosphorus_mg": 1,
+    "vit_a_ug": 2,
+    "vit_c_mg": 2,
+    "thiamin_mg": 1,
+    "riboflavin_mg": 1,
+    "niacin_mg": 1,
+    "vit_b6_mg": 2,
+    "folate_dfe_ug": 1,
+    "folate_food_ug": 1,
+    "folic_acid_ug": 1,
+    "vit_b12_ug": 2,
+    "vit_d_ug": 7,
+    "vit_e_mg": 9,
+    "vit_k_ug": 11,
+    "water_g": 1,
+    "added_sugar_g": 24755
+  },
+  "unique_cuisines": [
+    "American",
+    "Asian",
+    "British",
+    "Caribbean",
+    "Central Europe",
+    "Chinese",
+    "Eastern Europe",
+    "French",
+    "Greek",
+    "Indian",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Kosher",
+    "Mediterranean",
+    "Mexican",
+    "Middle Eastern",
+    "Nordic",
+    "South American",
+    "South East Asian",
+    "World"
+  ],
+  "unique_diets": [
+    "Balanced",
+    "High-Fiber",
+    "High-Protein",
+    "Low-Carb",
+    "Low-Fat",
+    "Low-Sodium"
+  ],
+  "unique_health_labels": [
+    "Dairy-Free",
+    "Egg-Free",
+    "Fish-Free",
+    "Gluten-Free",
+    "Low Sugar",
+    "Paleo",
+    "Peanut-Free",
+    "Shellfish-Free",
+    "Soy-Free",
+    "Tree-Nut-Free",
+    "Vegan",
+    "Vegetarian"
+  ],
+  "unique_meal_types": [
+    "Breakfast",
+    "Brunch",
+    "Lunch/Dinner",
+    "Snack",
+    "Teatime"
+  ],
+  "top_50_ingredients": [
+    {
+      "ingredient": "salt",
+      "count": 16057
+    },
+    {
+      "ingredient": "garlic",
+      "count": 10749
+    },
+    {
+      "ingredient": "olive oil",
+      "count": 8073
+    },
+    {
+      "ingredient": "water",
+      "count": 6651
+    },
+    {
+      "ingredient": "black pepper",
+      "count": 6491
+    },
+    {
+      "ingredient": "pepper",
+      "count": 6046
+    },
+    {
+      "ingredient": "butter",
+      "count": 5394
+    },
+    {
+      "ingredient": "sugar",
+      "count": 5365
+    },
+    {
+      "ingredient": "kosher salt",
+      "count": 5150
+    },
+    {
+      "ingredient": "onion",
+      "count": 4884
+    },
+    {
+      "ingredient": "eggs",
+      "count": 4193
+    },
+    {
+      "ingredient": "lemon juice",
+      "count": 3515
+    },
+    {
+      "ingredient": "parsley",
+      "count": 3353
+    },
+    {
+      "ingredient": "unsalted butter",
+      "count": 3171
+    },
+    {
+      "ingredient": "all-purpose flour",
+      "count": 3040
+    },
+    {
+      "ingredient": "vanilla extract",
+      "count": 2755
+    },
+    {
+      "ingredient": "milk",
+      "count": 2525
+    },
+    {
+      "ingredient": "lemon",
+      "count": 2464
+    },
+    {
+      "ingredient": "sea salt",
+      "count": 2318
+    },
+    {
+      "ingredient": "egg",
+      "count": 2288
+    },
+    {
+      "ingredient": "honey",
+      "count": 2247
+    },
+    {
+      "ingredient": "vegetable oil",
+      "count": 2200
+    },
+    {
+      "ingredient": "baking powder",
+      "count": 2076
+    },
+    {
+      "ingredient": "extra-virgin olive oil",
+      "count": 2066
+    },
+    {
+      "ingredient": "cilantro",
+      "count": 1996
+    },
+    {
+      "ingredient": "cumin",
+      "count": 1973
+    },
+    {
+      "ingredient": "flour",
+      "count": 1955
+    },
+    {
+      "ingredient": "parmesan cheese",
+      "count": 1820
+    },
+    {
+      "ingredient": "brown sugar",
+      "count": 1790
+    },
+    {
+      "ingredient": "red onion",
+      "count": 1759
+    },
+    {
+      "ingredient": "garlic powder",
+      "count": 1660
+    },
+    {
+      "ingredient": "carrots",
+      "count": 1539
+    },
+    {
+      "ingredient": "extra virgin olive oil",
+      "count": 1535
+    },
+    {
+      "ingredient": "granulated sugar",
+      "count": 1498
+    },
+    {
+      "ingredient": "cinnamon",
+      "count": 1498
+    },
+    {
+      "ingredient": "baking soda",
+      "count": 1492
+    },
+    {
+      "ingredient": "celery",
+      "count": 1491
+    },
+    {
+      "ingredient": "lime juice",
+      "count": 1485
+    },
+    {
+      "ingredient": "tomatoes",
+      "count": 1481
+    },
+    {
+      "ingredient": "ground cinnamon",
+      "count": 1444
+    },
+    {
+      "ingredient": "soy sauce",
+      "count": 1381
+    },
+    {
+      "ingredient": "spinach",
+      "count": 1373
+    },
+    {
+      "ingredient": "bacon",
+      "count": 1320
+    },
+    {
+      "ingredient": "lime",
+      "count": 1241
+    },
+    {
+      "ingredient": "oil",
+      "count": 1237
+    },
+    {
+      "ingredient": "cheddar cheese",
+      "count": 1223
+    },
+    {
+      "ingredient": "heavy cream",
+      "count": 1221
+    },
+    {
+      "ingredient": "maple syrup",
+      "count": 1206
+    },
+    {
+      "ingredient": "paprika",
+      "count": 1175
+    },
+    {
+      "ingredient": "mayonnaise",
+      "count": 1129
+    }
+  ],
+  "missing_limitations": [
+    "Preparation instructions text is not present in recipes-with-nutrition.csv (external recipe URLs are provided instead).",
+    "Preparation time and cooking time columns are not present in recipes-with-nutrition.csv.",
+    "No dedicated recipe description column exists; recipe metadata includes recipe_name, ingredients, cuisine_type, meal_type, dish_type, diet_labels, and health_labels.",
+    "Indian cuisine accounts for 915 recipes out of 39,447 total multi-cuisine recipes (predominantly American, Italian, Mediterranean, French, etc.).",
+    "120 recipes lack a mappable primary dish_type ('Unknown', 'special occasions', 'preps') and are excluded from supervised classification training while remaining searchable in the catalog."
+  ]
+}

@@ -1,0 +1,4 @@
+python c:\Users\yashw\OneDrive\Documents\ML\rl-car-simulator\main.py
+
+
+python -m streamlit run c:\Users\yashw\OneDrive\Documents\ML\NUTRIFIND\app.py

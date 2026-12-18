@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="44" viewBox="0 0 230 44">
+  <rect x="2" y="4" width="36" height="36" rx="10" fill="#1B5E20"/>
+  <path d="M20 12c-5.5 0-9 4.2-9 9.2 0 4.5 3.4 8.3 8.2 8.8 0.5-4.3 2.4-7.9 6.3-10.7-2.6 0.6-4.9 2.3-6.4 4.8 0.2-3.7 2.2-6.8 6.4-8.8C24.2 12.4 22.2 12 20 12z" fill="#A5D6A7"/>
+  <circle cx="26.5" cy="14.5" r="2.5" fill="#E8F5E9"/>
+  <text x="48" y="23" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="800" fill="#1B5E20" letter-spacing="-0.4">NUTRIFIND</text>
+  <text x="48" y="37" font-family="Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#556B58">Discover Food. Understand Nutrition.</text>
+</svg>
